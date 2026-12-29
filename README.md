@@ -12,7 +12,7 @@ CSE undergrad at VIT Chennai (graduating 2028). I build applied LLM products tha
 | Project | What it does | Result |
 | :-- | :-- | :-- |
 | [**Clause & Effect**](https://github.com/RaghavPrasanna9207/clause-and-effect) | Reads an Indian health insurance policy and flags the clauses most likely to get a claim denied. Runs fully offline on a local 7B model. | 101 of 120 scenario verdicts correct, about 82% on held-out questions, every invented quotation caught |
-| [**The Tell**](https://github.com/RaghavPrasanna9207/the-tell) | Names the manipulation technique behind a scam message and explains how it works. | A 150M-parameter distilled model settles about 71% of messages on its own, at 30x smaller than its 7B teacher |
+| [**The Tell**](https://github.com/RaghavPrasanna9207/the-tell) | Names the manipulation technique behind a scam message and explains how it works. | A 150M-parameter distilled model settles about 71% of messages on its own, at about 47x fewer parameters and 8x smaller on disk than its 7B teacher |
 | [**Spillway**](https://github.com/RaghavPrasanna9207/spillway) | Plans temporary staffing and picking waves for a fulfilment centre during a sales peak. | In 30 simulated runs, cut late orders from 44.5% to 9.2% and total cost by 79% against oldest-first picking |
 
 ## Tech stack
